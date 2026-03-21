@@ -9,10 +9,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Data Pipeline
 
-- [ ] **DATA-01**: Preprocessing pipeline parses raw plain-text Discord export into clean, training-ready format
-- [ ] **DATA-02**: System messages, bot commands, and noise stripped from training data
+- [x] **DATA-01**: Preprocessing pipeline parses raw plain-text Discord export into clean, training-ready format
+- [x] **DATA-02**: System messages, bot commands, and noise stripped from training data
 - [ ] **DATA-03**: Custom BPE tokenizer trained on chat corpus with 4k-8k vocabulary
-- [ ] **DATA-04**: Messages tagged by speaker to enable per-user data splitting
+- [x] **DATA-04**: Messages tagged by speaker to enable per-user data splitting
 - [ ] **DATA-05**: Training/validation split by time (not random) for overfitting detection
 
 ### Model Training
@@ -79,10 +79,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
+| DATA-02 | Phase 1 | Complete |
 | DATA-03 | Phase 1 | Pending |
-| DATA-04 | Phase 1 | Pending |
+| DATA-04 | Phase 1 | Complete |
 | DATA-05 | Phase 1 | Pending |
 | MODL-01 | Phase 2 | Pending |
 | MODL-02 | Phase 2 | Pending |
