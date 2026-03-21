@@ -3,13 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: unknown
-stopped_at: Completed 01-01-PLAN.md
-last_updated: "2026-03-21T22:02:36.557Z"
+stopped_at: Completed 01-02-PLAN.md
+last_updated: "2026-03-21T22:15:43.820Z"
 progress:
   total_phases: 4
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 2
-  completed_plans: 1
+  completed_plans: 2
 ---
 
 # Project State
@@ -47,6 +47,7 @@ Plan: 2 of 2
 
 *Updated after each plan completion*
 | Phase 01 P01 | 6min | 2 tasks | 10 files |
+| Phase 01 P02 | 3min | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -58,6 +59,8 @@ Recent decisions affecting current work:
 - [Roadmap]: 4 phases derived from requirement categories (Data Pipeline, Model Training, Discord Bot, Deployment). MODL-05 (Markov chain) assigned to Phase 3 (bot) rather than Phase 2 (training) since it's an alternative response mode, not part of transformer training.
 - [Phase 01]: Hatchling build backend with src/ layout packaging (tool.hatch.build.targets.wheel.packages)
 - [Phase 01]: 128,164 clean messages from 151,992 raw (15.7% dropped: bots, pinned, system, bare URLs). corpus.txt is plain text only, no conversation tokens (per D-14).
+- [Phase 01]: 6050 total vocab (6000 BPE + 50 special tokens). Embedding params 2.3M, well under 30% of 25M budget.
+- [Phase 01]: Conversation structure tokens inserted as integer IDs in prepare.py, not as text in corpus.txt (D-14/Pitfall 9). 30-min gap yields 11,460 conversations.
 
 ### Pending Todos
 
@@ -70,6 +73,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-21T22:02:36.555Z
-Stopped at: Completed 01-01-PLAN.md
+Last session: 2026-03-21T22:15:43.816Z
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None

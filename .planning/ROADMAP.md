@@ -33,7 +33,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Parse Discord exports, clean noise, assemble speaker-tagged corpus (DATA-01, DATA-02, DATA-04)
-- [ ] 01-02-PLAN.md — Train BPE tokenizer, encode corpus, produce binary train/val splits (DATA-03, DATA-05)
+- [x] 01-02-PLAN.md — Train BPE tokenizer, encode corpus, produce binary train/val splits (DATA-03, DATA-05)
 
 ### Phase 2: Model Training
 **Goal**: A trained transformer checkpoint that generates text recognizably reflecting the friend group's language patterns
