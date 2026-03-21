@@ -44,11 +44,11 @@ Plans:
   2. Validation loss tracked throughout training and does not diverge from training loss (overfitting monitored)
   3. Generated text samples show diversity (not memorized training data) and recognizably reflect group vocabulary, phrases, and speech patterns
   4. Model generates discrete messages that respect turn boundary tokens (starts and stops cleanly)
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
+- [ ] 02-01-PLAN.md — GPT model architecture (28.4M params) and generation logic with tests (MODL-01, MODL-04)
+- [ ] 02-02-PLAN.md — Training loop, checkpointing, overfitting monitoring, CLI scripts, and quality evaluation (MODL-02, MODL-03, MODL-04)
 
 ### Phase 3: Discord Bot and Inference
 **Goal**: A working Discord bot that responds to mentions and commands with model-generated text, with rate limiting, error handling, and a Markov chain fallback mode
@@ -87,6 +87,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Data Pipeline and Tokenizer | 0/2 | Planning complete | - |
-| 2. Model Training | 0/0 | Not started | - |
+| 2. Model Training | 0/2 | Planning complete | - |
 | 3. Discord Bot and Inference | 0/0 | Not started | - |
 | 4. Deployment | 0/0 | Not started | - |
