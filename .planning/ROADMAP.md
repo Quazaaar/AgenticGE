@@ -29,11 +29,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Custom BPE tokenizer trained on the corpus with 4k-8k vocabulary, where embedding parameters consume less than 30% of total model parameter budget
   4. Messages are tagged by speaker, enabling per-user data analysis
   5. Data split into train/val by time (not random), producing binary `train.bin` and `val.bin` files
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
+- [ ] 01-01-PLAN.md — Parse Discord exports, clean noise, assemble speaker-tagged corpus (DATA-01, DATA-02, DATA-04)
+- [ ] 01-02-PLAN.md — Train BPE tokenizer, encode corpus, produce binary train/val splits (DATA-03, DATA-05)
 
 ### Phase 2: Model Training
 **Goal**: A trained transformer checkpoint that generates text recognizably reflecting the friend group's language patterns
@@ -86,7 +86,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Pipeline and Tokenizer | 0/0 | Not started | - |
+| 1. Data Pipeline and Tokenizer | 0/2 | Planning complete | - |
 | 2. Model Training | 0/0 | Not started | - |
 | 3. Discord Bot and Inference | 0/0 | Not started | - |
 | 4. Deployment | 0/0 | Not started | - |
