@@ -1,0 +1,28 @@
+# Training data (raw exports)
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed outputs (generated, large)
+data/processed/*.bin
+data/processed/corpus.txt
+data/processed/manifest.json
+
+# Keep these tracked:
+# data/processed/tokenizer.json
+# data/processed/stats.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

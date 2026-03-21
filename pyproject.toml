@@ -1,0 +1,28 @@
+[project]
+name = "agenticge"
+version = "0.1.0"
+description = "A small transformer LLM trained on Discord chat messages"
+requires-python = ">=3.12"
+dependencies = [
+    "tokenizers>=0.22",
+    "numpy>=2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.15.7",
+]
