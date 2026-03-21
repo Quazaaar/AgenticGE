@@ -41,15 +41,15 @@ created: 2026-03-21
 | 01-01-01 | 01 | 1 | DATA-01 | unit | `uv run pytest tests/test_parse.py::test_header_parsing -x` | Wave 0 | pending |
 | 01-01-02 | 01 | 1 | DATA-01 | unit | `uv run pytest tests/test_parse.py::test_multiline_messages -x` | Wave 0 | pending |
 | 01-01-03 | 01 | 1 | DATA-01 | unit | `uv run pytest tests/test_parse.py::test_file_preamble -x` | Wave 0 | pending |
-| 01-02-01 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_parse.py::test_bot_filtering -x` | Wave 0 | pending |
-| 01-02-02 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_parse.py::test_block_stripping -x` | Wave 0 | pending |
-| 01-02-03 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_parse.py::test_url_handling -x` | Wave 0 | pending |
-| 01-02-04 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_parse.py::test_system_messages -x` | Wave 0 | pending |
-| 01-02-05 | 01 | 1 | DATA-02 | integration | `uv run pytest tests/test_parse.py::test_spot_check_100 -x` | Wave 0 | pending |
+| 01-02-01 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_clean.py::test_bot_filtering -x` | Wave 0 | pending |
+| 01-02-02 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_clean.py::test_block_stripping -x` | Wave 0 | pending |
+| 01-02-03 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_clean.py::test_url_handling -x` | Wave 0 | pending |
+| 01-02-04 | 01 | 1 | DATA-02 | unit | `uv run pytest tests/test_clean.py::test_system_messages -x` | Wave 0 | pending |
+| 01-02-05 | 01 | 1 | DATA-02 | integration | `uv run pytest tests/test_clean.py::test_spot_check_100 -x` | Wave 0 | pending |
 | 01-03-01 | 02 | 2 | DATA-03 | unit | `uv run pytest tests/test_tokenizer.py::test_vocab_size -x` | Wave 0 | pending |
 | 01-03-02 | 02 | 2 | DATA-03 | unit | `uv run pytest tests/test_tokenizer.py::test_special_tokens -x` | Wave 0 | pending |
 | 01-03-03 | 02 | 2 | DATA-03 | unit | `uv run pytest tests/test_tokenizer.py::test_embedding_budget -x` | Wave 0 | pending |
-| 01-04-01 | 01 | 1 | DATA-04 | unit | `uv run pytest tests/test_parse.py::test_speaker_tagging -x` | Wave 0 | pending |
+| 01-04-01 | 01 | 1 | DATA-04 | unit | `uv run pytest tests/test_clean.py::test_user_tokens -x` | Wave 0 | pending |
 | 01-05-01 | 02 | 2 | DATA-05 | unit | `uv run pytest tests/test_prepare.py::test_chronological_split -x` | Wave 0 | pending |
 | 01-05-02 | 02 | 2 | DATA-05 | unit | `uv run pytest tests/test_prepare.py::test_binary_output -x` | Wave 0 | pending |
 
@@ -62,8 +62,9 @@ created: 2026-03-21
 - [ ] `pyproject.toml` — project init with uv, pytest config
 - [ ] `Makefile` — `make prepare-data`, `make train-tokenizer`, `make test`
 - [ ] `tests/test_parse.py` — parser unit tests (stubs)
+- [ ] `tests/test_clean.py` — cleaning pipeline tests (stubs)
 - [ ] `tests/test_tokenizer.py` — tokenizer sanity checks (stubs)
-- [ ] `tests/test_prepare.py` — binary output and split tests (stubs)
+- [ ] `tests/test_prepare.py` — binary output, split, and conversation assembly tests (stubs)
 - [ ] `tests/conftest.py` — shared fixtures (sample messages, temp dirs)
 
 ---
