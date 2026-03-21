@@ -1,4 +1,4 @@
-.PHONY: prepare-data train-tokenizer test test-verbose lint format stats help
+.PHONY: prepare-data train-tokenizer train generate test test-verbose lint format stats help
 
 prepare-data: ## Run full data pipeline: parse, clean, tokenize, encode, split
 	@mkdir -p data/processed
@@ -9,6 +9,12 @@ stats: ## Print corpus statistics from stats.json
 
 train-tokenizer: ## Train BPE tokenizer on corpus (Plan 02)
 	uv run python -m src.data.tokenizer
+
+train: ## Train GPT model on preprocessed data
+	uv run python scripts/train.py
+
+generate: ## Generate text samples from trained model
+	uv run python scripts/generate.py
 
 test: ## Run tests (stop on first failure)
 	uv run pytest tests/ -x -q
