@@ -17,10 +17,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Model Training
 
-- [ ] **MODL-01**: Small transformer model (10-50M params) defined following nanoGPT architecture
+- [x] **MODL-01**: Small transformer model (10-50M params) defined following nanoGPT architecture
 - [ ] **MODL-02**: Model trained from scratch on preprocessed chat data
 - [ ] **MODL-03**: Training monitored with validation loss to detect overfitting
-- [ ] **MODL-04**: Trained model generates text recognizably reflecting friend group language patterns
+- [x] **MODL-04**: Trained model generates text recognizably reflecting friend group language patterns
 - [ ] **MODL-05**: Markov chain generator built from same preprocessed data as alternative mode
 
 ### Discord Bot
@@ -84,10 +84,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DATA-03 | Phase 1 | Complete |
 | DATA-04 | Phase 1 | Complete |
 | DATA-05 | Phase 1 | Complete |
-| MODL-01 | Phase 2 | Pending |
+| MODL-01 | Phase 2 | Complete |
 | MODL-02 | Phase 2 | Pending |
 | MODL-03 | Phase 2 | Pending |
-| MODL-04 | Phase 2 | Pending |
+| MODL-04 | Phase 2 | Complete |
 | MODL-05 | Phase 3 | Pending |
 | BOT-01 | Phase 3 | Pending |
 | BOT-02 | Phase 3 | Pending |

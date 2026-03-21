@@ -47,7 +47,7 @@ Plans:
 **Plans:** 2 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — GPT model architecture (28.4M params) and generation logic with tests (MODL-01, MODL-04)
+- [x] 02-01-PLAN.md — GPT model architecture (28.4M params) and generation logic with tests (MODL-01, MODL-04)
 - [ ] 02-02-PLAN.md — Training loop, checkpointing, overfitting monitoring, CLI scripts, and quality evaluation (MODL-02, MODL-03, MODL-04)
 
 ### Phase 3: Discord Bot and Inference

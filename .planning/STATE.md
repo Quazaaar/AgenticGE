@@ -3,13 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: unknown
-stopped_at: Completed 01-02-PLAN.md
-last_updated: "2026-03-21T22:20:10.351Z"
+stopped_at: Completed 02-01-PLAN.md
+last_updated: "2026-03-21T23:26:05.610Z"
 progress:
   total_phases: 4
   completed_phases: 1
-  total_plans: 2
-  completed_plans: 2
+  total_plans: 4
+  completed_plans: 3
 ---
 
 # Project State
@@ -19,12 +19,12 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-21)
 
 **Core value:** The model's output must show recognizable traces of the friend group's language -- their words, phrases, and patterns -- not gibberish.
-**Current focus:** Phase 01 — data-pipeline
+**Current focus:** Phase 02 — model-training
 
 ## Current Position
 
-Phase: 2
-Plan: Not started
+Phase: 02 (model-training) — EXECUTING
+Plan: 2 of 2
 
 ## Performance Metrics
 
@@ -48,6 +48,7 @@ Plan: Not started
 *Updated after each plan completion*
 | Phase 01 P01 | 6min | 2 tasks | 10 files |
 | Phase 01 P02 | 3min | 2 tasks | 9 files |
+| Phase 02 P01 | 6min | 2 tasks | 7 files |
 
 ## Accumulated Context
 
@@ -61,6 +62,8 @@ Recent decisions affecting current work:
 - [Phase 01]: 128,164 clean messages from 151,992 raw (15.7% dropped: bots, pinned, system, bare URLs). corpus.txt is plain text only, no conversation tokens (per D-14).
 - [Phase 01]: 6050 total vocab (6000 BPE + 50 special tokens). Embedding params 2.3M, well under 30% of 25M budget.
 - [Phase 01]: Conversation structure tokens inserted as integer IDs in prepare.py, not as text in corpus.txt (D-14/Pitfall 9). 30-min gap yields 11,460 conversations.
+- [Phase 02]: Weight-tied params excluded from optimizer decay/no-decay to avoid double-counting (lm_head.weight == wte.weight)
+- [Phase 02]: PyTorch installed from default PyPI (not cu121 index) for Windows wheel availability
 
 ### Pending Todos
 
@@ -73,6 +76,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-21T22:15:43.816Z
-Stopped at: Completed 01-02-PLAN.md
+Last session: 2026-03-21T23:26:05.607Z
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None
