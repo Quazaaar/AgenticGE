@@ -12,11 +12,9 @@ The model's output must show recognizable traces of the friend group's language 
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Preprocess plain-text Discord chat logs into training-ready format — Validated in Phase 1: Data Pipeline and Tokenizer
 
 ### Active
-
-- [ ] Preprocess plain-text Discord chat logs into training-ready format
 - [ ] Train a small transformer model (~10-50M params) from scratch on the chat data
 - [ ] Model generates text that recognizably reflects the friend group's language patterns
 - [ ] Discord bot responds when mentioned or via command
@@ -33,7 +31,7 @@ The model's output must show recognizable traces of the friend group's language 
 
 ## Context
 
-- ~100k Discord messages available as plain text export
+- ~152k Discord messages available as plain text export (4 files, confirmed in Phase 1)
 - Friend group wants a bot that "sounds like them" — inside jokes, slang, speech patterns
 - Cost sensitivity is a priority — small model keeps hosting cheap
 - Training from scratch chosen over fine-tuning for maximum data saturation and minimum hosting cost
@@ -43,7 +41,7 @@ The model's output must show recognizable traces of the friend group's language 
 
 - **Budget**: Hosting must be low monthly cost (cheap cloud VM or serverless GPU endpoint)
 - **Model size**: Small enough to run on budget infrastructure (~10-50M parameters)
-- **Data**: Training data is fixed at ~100k plain-text Discord messages
+- **Data**: Training data is fixed at ~152k plain-text Discord messages (128k after cleaning)
 - **Platform**: Discord bot integration required
 
 ## Key Decisions
@@ -71,4 +69,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-21 after initialization*
+*Last updated: 2026-03-21 after Phase 1 completion*
