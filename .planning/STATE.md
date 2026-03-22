@@ -3,13 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: unknown
-stopped_at: "Checkpoint: 03-02-PLAN.md Task 2 (human-verify)"
-last_updated: "2026-03-22T02:39:36.726Z"
+stopped_at: Completed 04-01-PLAN.md
+last_updated: "2026-03-22T03:20:07.320Z"
 progress:
   total_phases: 4
   completed_phases: 3
-  total_plans: 6
-  completed_plans: 6
+  total_plans: 8
+  completed_plans: 7
 ---
 
 # Project State
@@ -19,12 +19,12 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-21)
 
 **Core value:** The model's output must show recognizable traces of the friend group's language -- their words, phrases, and patterns -- not gibberish.
-**Current focus:** Phase 03 — discord-bot-and-inference
+**Current focus:** Phase 04 — deployment
 
 ## Current Position
 
-Phase: 4
-Plan: Not started
+Phase: 04 (deployment) — EXECUTING
+Plan: 2 of 2
 
 ## Performance Metrics
 
@@ -52,6 +52,7 @@ Plan: Not started
 | Phase 02 P02 | 4min | 2 tasks | 4 files |
 | Phase 03 P01 | 4min | 2 tasks | 8 files |
 | Phase 03 P02 | 3min | 1 tasks | 7 files |
+| Phase 04 P01 | 3min | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -73,6 +74,8 @@ Recent decisions affecting current work:
 - [Phase 03]: Extracted load_checkpoint to src/model/checkpoint.py for clean imports from scripts and inference server
 - [Phase 03]: pytest-asyncio added as dev dependency for async test coverage of ModelServer
 - [Phase 03]: ModelServer injected via create_bot factory for testability -- mocked Discord objects in all tests
+- [Phase 04]: Platform markers in pyproject.toml for CPU/CUDA PyTorch switching (no separate config files)
+- [Phase 04]: Webhook startup alert optional via WEBHOOK_URL env var; _generate_and_log helper centralizes logging
 
 ### Pending Todos
 
@@ -85,6 +88,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-22T02:22:00.857Z
-Stopped at: Checkpoint: 03-02-PLAN.md Task 2 (human-verify)
+Last session: 2026-03-22T03:20:07.318Z
+Stopped at: Completed 04-01-PLAN.md
 Resume file: None

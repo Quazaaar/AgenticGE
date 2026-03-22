@@ -35,9 +35,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Deployment
 
-- [ ] **DEPL-01**: Model runs inference on CPU with sub-5-second response time
-- [ ] **DEPL-02**: Bot deployed to cloud VPS at low monthly cost ($5-10/mo range)
-- [ ] **DEPL-03**: Process management ensures auto-restart and logging (systemd or equivalent)
+- [x] **DEPL-01**: Model runs inference on CPU with sub-5-second response time
+- [x] **DEPL-02**: Bot deployed to cloud VPS at low monthly cost ($5-10/mo range)
+- [x] **DEPL-03**: Process management ensures auto-restart and logging (systemd or equivalent)
 
 ## v2 Requirements
 
@@ -96,9 +96,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | BOT-05 | Phase 3 | Pending |
 | BOT-06 | Phase 3 | Complete |
 | BOT-07 | Phase 3 | Complete |
-| DEPL-01 | Phase 4 | Pending |
-| DEPL-02 | Phase 4 | Pending |
-| DEPL-03 | Phase 4 | Pending |
+| DEPL-01 | Phase 4 | Complete |
+| DEPL-02 | Phase 4 | Complete |
+| DEPL-03 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 20 total
