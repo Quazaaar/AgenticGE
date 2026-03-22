@@ -17,11 +17,8 @@ if _project_root not in sys.path:
     sys.path.insert(0, _project_root)
 
 from src.data.tokenizer import load_tokenizer
+from src.model.checkpoint import load_checkpoint
 from src.model.generate import generate
-
-# Import load_checkpoint from train.py (same scripts/ directory)
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from train import load_checkpoint
 
 
 def main():

@@ -29,6 +29,7 @@ _project_root = str(Path(__file__).resolve().parent.parent)
 if _project_root not in sys.path:
     sys.path.insert(0, _project_root)
 
+from src.model.checkpoint import load_checkpoint
 from src.model.config import GPTConfig
 from src.model.gpt import GPT
 
@@ -212,27 +213,6 @@ def save_checkpoint(model, optimizer, config, iter_num, best_val_loss, path):
         "best_val_loss": best_val_loss,
     }
     torch.save(checkpoint, path)
-
-
-def load_checkpoint(path, device):
-    """Load a checkpoint and reconstruct the model.
-
-    Rebuilds GPTConfig from saved model_args, creates a new GPT model,
-    and loads the saved state dict.
-
-    Args:
-        path: File path to the checkpoint.
-        device: Target device ('cpu' or 'cuda').
-
-    Returns:
-        Tuple (model, checkpoint_dict).
-    """
-    checkpoint = torch.load(path, map_location=device, weights_only=False)
-    config = GPTConfig(**checkpoint["model_args"])
-    model = GPT(config)
-    model.load_state_dict(checkpoint["model"])
-    model.to(device)
-    return model, checkpoint
 
 
 # ---------------------------------------------------------------------------

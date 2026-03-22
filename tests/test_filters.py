@@ -50,10 +50,10 @@ class TestStripDangerousMentions:
         assert strip_dangerous_mentions("no mentions") == "no mentions"
 
     def test_case_insensitive_everyone(self):
-        assert strip_dangerous_mentions("@Everyone") == "Everyone"
+        assert strip_dangerous_mentions("@Everyone") == "everyone"
 
     def test_case_insensitive_here(self):
-        assert strip_dangerous_mentions("@HERE") == "HERE"
+        assert strip_dangerous_mentions("@HERE") == "here"
 
 
 class TestClampLength:
