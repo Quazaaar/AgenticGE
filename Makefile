@@ -1,4 +1,4 @@
-.PHONY: prepare-data train-tokenizer train generate test test-verbose lint format stats help
+.PHONY: prepare-data train-tokenizer train generate bot test test-verbose lint format stats help
 
 prepare-data: ## Run full data pipeline: parse, clean, tokenize, encode, split
 	@mkdir -p data/processed
@@ -15,6 +15,9 @@ train: ## Train GPT model on preprocessed data
 
 generate: ## Generate text samples from trained model
 	uv run python scripts/generate.py
+
+bot: ## Run Discord bot
+	uv run python scripts/run_bot.py
 
 test: ## Run tests (stop on first failure)
 	uv run pytest tests/ -x -q
