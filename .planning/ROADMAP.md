@@ -51,20 +51,19 @@ Plans:
 - [x] 02-02-PLAN.md — Training loop, checkpointing, overfitting monitoring, CLI scripts, and quality evaluation (MODL-02, MODL-03, MODL-04)
 
 ### Phase 3: Discord Bot and Inference
-**Goal**: A working Discord bot that responds to mentions and commands with model-generated text, with rate limiting, error handling, and a Markov chain fallback mode
+**Goal**: A working Discord bot that responds to mentions, slash commands, and DMs with model-generated text, with rate limiting, error handling, and output filtering
 **Depends on**: Phase 2
-**Requirements**: BOT-01, BOT-02, BOT-03, BOT-04, BOT-05, BOT-06, BOT-07, MODL-05
+**Requirements**: BOT-01, BOT-02, BOT-03, BOT-04, BOT-05, BOT-06, BOT-07
 **Success Criteria** (what must be TRUE):
-  1. Bot responds when @mentioned in a channel and when a slash/prefix command is used
+  1. Bot responds when @mentioned in a channel and when the /speak slash command is used
   2. Bot shows typing indicator while generating, and responses arrive within 5 seconds
-  3. Responses are clamped to sensible length (non-empty, within Discord's 2000-char limit), with URLs stripped and minimal sanity filtering applied
-  4. Per-user cooldown prevents spam; errors produce a fallback message instead of tracebacks in the channel
-  5. Markov chain generator available as an alternative response mode, built from the same preprocessed data
-**Plans**: TBD
+  3. Responses are clamped to 1-500 characters, with @everyone/@here and special tokens stripped
+  4. Per-user cooldown (5s) prevents spam; errors produce a fallback message instead of tracebacks in the channel
+**Plans:** 2 plans
 
 Plans:
-- [ ] 03-01: TBD
-- [ ] 03-02: TBD
+- [ ] 03-01-PLAN.md — Inference serving layer (ModelServer, output filters, load_checkpoint refactor) with tests (BOT-03, BOT-04, BOT-06, BOT-07)
+- [ ] 03-02-PLAN.md — Discord bot wiring (handlers, slash command, cooldown, entry point) with tests and live verification (BOT-01, BOT-02, BOT-03, BOT-04, BOT-05, BOT-06, BOT-07)
 
 ### Phase 4: Deployment
 **Goal**: Bot running on cloud infrastructure, accessible to the friend group, with auto-restart and logging
@@ -86,7 +85,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Data Pipeline and Tokenizer | 0/2 | Planning complete | - |
-| 2. Model Training | 0/2 | Planning complete | - |
-| 3. Discord Bot and Inference | 0/0 | Not started | - |
+| 1. Data Pipeline and Tokenizer | 2/2 | Complete | - |
+| 2. Model Training | 2/2 | Complete | - |
+| 3. Discord Bot and Inference | 0/2 | Planning complete | - |
 | 4. Deployment | 0/0 | Not started | - |
