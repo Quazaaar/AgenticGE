@@ -9,8 +9,9 @@ import os
 import re
 import time
 
+import aiohttp
 import discord
-from discord import app_commands
+from discord import Webhook, app_commands
 from discord.ext import commands
 
 from src.bot.inference import ModelServer
@@ -53,11 +54,33 @@ def create_bot(model_server: ModelServer) -> commands.Bot:
 
     bot = commands.Bot(command_prefix="!", intents=intents)
 
+    # -- Generation helper with content + latency logging (D-12, D-13) --------
+
+    async def _generate_and_log(prompt: str) -> str:
+        """Generate a response, logging content and latency (D-12, D-13)."""
+        t0 = time.monotonic()
+        text = await model_server.generate_response(prompt)
+        elapsed = time.monotonic() - t0
+        print(f"Generated: {text!r} | latency={elapsed:.2f}s")
+        return text
+
     # -- on_ready event -------------------------------------------------------
 
     @bot.event
     async def on_ready():
         print(f"Logged in as {bot.user} (ID: {bot.user.id})")
+
+        webhook_url = os.getenv("WEBHOOK_URL")
+        if webhook_url:
+            try:
+                async with aiohttp.ClientSession() as session:
+                    webhook = Webhook.from_url(webhook_url, session=session)
+                    await webhook.send(
+                        f"Bot online: {bot.user.name} (started at <t:{int(time.time())}:F>)",
+                        username="AgenticGE Status",
+                    )
+            except Exception:
+                print("Warning: Failed to send startup webhook alert")
 
     # -- setup_hook: sync slash commands --------------------------------------
 
@@ -85,7 +108,7 @@ def create_bot(model_server: ModelServer) -> commands.Bot:
         await interaction.response.defer(thinking=True)
         update_cooldown(interaction.user.id)
         try:
-            text = await model_server.generate_response(prompt)
+            text = await _generate_and_log(prompt)
             await interaction.followup.send(text)
         except Exception:
             try:
@@ -107,7 +130,7 @@ def create_bot(model_server: ModelServer) -> commands.Bot:
             update_cooldown(message.author.id)
             try:
                 async with message.channel.typing():
-                    text = await model_server.generate_response(message.content)
+                    text = await _generate_and_log(message.content)
                 await message.reply(text, mention_author=False)
             except Exception:
                 pass
@@ -125,7 +148,7 @@ def create_bot(model_server: ModelServer) -> commands.Bot:
         update_cooldown(message.author.id)
         try:
             async with message.channel.typing():
-                text = await model_server.generate_response(prompt)
+                text = await _generate_and_log(prompt)
             await message.reply(text, mention_author=False)
         except Exception:
             pass
