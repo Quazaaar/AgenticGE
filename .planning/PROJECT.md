@@ -13,10 +13,10 @@ The model's output must show recognizable traces of the friend group's language 
 ### Validated
 
 - [x] Preprocess plain-text Discord chat logs into training-ready format — Validated in Phase 1: Data Pipeline and Tokenizer
+- [x] Train a small transformer model (~10-50M params) from scratch on the chat data — Validated in Phase 2: Model Training
+- [x] Model generates text that recognizably reflects the friend group's language patterns — Validated in Phase 2: Model Training
 
 ### Active
-- [ ] Train a small transformer model (~10-50M params) from scratch on the chat data
-- [ ] Model generates text that recognizably reflects the friend group's language patterns
 - [ ] Discord bot responds when mentioned or via command
 - [ ] Bot sends model-generated messages as responses
 - [ ] Deployable to a cloud provider at low monthly cost
@@ -48,8 +48,8 @@ The model's output must show recognizable traces of the friend group's language 
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Train from scratch vs fine-tune | Maximizes friend-group voice, minimizes hosting cost, "dumb is fine" | — Pending |
-| ~10-50M parameter range | Balances recognizable output with cheap deployment | — Pending |
+| Train from scratch vs fine-tune | Maximizes friend-group voice, minimizes hosting cost, "dumb is fine" | Validated — 28.4M param model trained from scratch |
+| ~10-50M parameter range | Balances recognizable output with cheap deployment | 28.4M params (8 layers, 512 embed, 8 heads) |
 
 ## Evolution
 
@@ -69,4 +69,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-21 after Phase 1 completion*
+*Last updated: 2026-03-22 after Phase 2 completion*
