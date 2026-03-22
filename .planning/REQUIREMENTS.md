@@ -27,11 +27,11 @@ Requirements for initial release. Each maps to roadmap phases.
 
 - [ ] **BOT-01**: Bot responds when @mentioned in a Discord channel
 - [ ] **BOT-02**: Bot responds to a slash or prefix command
-- [ ] **BOT-03**: Bot shows typing indicator while generating response
-- [ ] **BOT-04**: Generated output clamped to sensible min/max length (no empty or wall-of-text responses)
+- [x] **BOT-03**: Bot shows typing indicator while generating response
+- [x] **BOT-04**: Generated output clamped to sensible min/max length (no empty or wall-of-text responses)
 - [ ] **BOT-05**: Per-user cooldown prevents spam (1 request per 5-10 seconds)
-- [ ] **BOT-06**: Bot handles errors gracefully with fallback message, no tracebacks in channel
-- [ ] **BOT-07**: Basic output filtering strips URLs and applies minimal sanity checks
+- [x] **BOT-06**: Bot handles errors gracefully with fallback message, no tracebacks in channel
+- [x] **BOT-07**: Basic output filtering strips URLs and applies minimal sanity checks
 
 ### Deployment
 
@@ -91,11 +91,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | MODL-05 | Phase 3 | Pending |
 | BOT-01 | Phase 3 | Pending |
 | BOT-02 | Phase 3 | Pending |
-| BOT-03 | Phase 3 | Pending |
-| BOT-04 | Phase 3 | Pending |
+| BOT-03 | Phase 3 | Complete |
+| BOT-04 | Phase 3 | Complete |
 | BOT-05 | Phase 3 | Pending |
-| BOT-06 | Phase 3 | Pending |
-| BOT-07 | Phase 3 | Pending |
+| BOT-06 | Phase 3 | Complete |
+| BOT-07 | Phase 3 | Complete |
 | DEPL-01 | Phase 4 | Pending |
 | DEPL-02 | Phase 4 | Pending |
 | DEPL-03 | Phase 4 | Pending |

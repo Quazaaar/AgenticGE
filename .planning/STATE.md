@@ -3,13 +3,13 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: unknown
-stopped_at: 02-02 Tasks 1-2 complete, Task 3 awaiting human-verify checkpoint
-last_updated: "2026-03-22T01:09:32.062Z"
+stopped_at: Completed 03-01-PLAN.md
+last_updated: "2026-03-22T02:16:27.772Z"
 progress:
   total_phases: 4
   completed_phases: 2
-  total_plans: 4
-  completed_plans: 4
+  total_plans: 6
+  completed_plans: 5
 ---
 
 # Project State
@@ -19,12 +19,12 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-21)
 
 **Core value:** The model's output must show recognizable traces of the friend group's language -- their words, phrases, and patterns -- not gibberish.
-**Current focus:** Phase 02 — model-training
+**Current focus:** Phase 03 — discord-bot-and-inference
 
 ## Current Position
 
-Phase: 3
-Plan: Not started
+Phase: 03 (discord-bot-and-inference) — EXECUTING
+Plan: 2 of 2
 
 ## Performance Metrics
 
@@ -50,6 +50,7 @@ Plan: Not started
 | Phase 01 P02 | 3min | 2 tasks | 9 files |
 | Phase 02 P01 | 6min | 2 tasks | 7 files |
 | Phase 02 P02 | 4min | 2 tasks | 4 files |
+| Phase 03 P01 | 4min | 2 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,8 @@ Recent decisions affecting current work:
 - [Phase 02]: get_lr uses nanoGPT function pattern (not PyTorch scheduler) for simplicity
 - [Phase 02]: GradScaler enabled only for float16, disabled for bfloat16 (Pitfall 6)
 - [Phase 02]: Periodic checkpoint cleanup keeps last 2 plus best (D-14)
+- [Phase 03]: Extracted load_checkpoint to src/model/checkpoint.py for clean imports from scripts and inference server
+- [Phase 03]: pytest-asyncio added as dev dependency for async test coverage of ModelServer
 
 ### Pending Todos
 
@@ -80,6 +83,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-21T23:32:21.715Z
-Stopped at: 02-02 Tasks 1-2 complete, Task 3 awaiting human-verify checkpoint
+Last session: 2026-03-22T02:16:27.769Z
+Stopped at: Completed 03-01-PLAN.md
 Resume file: None
