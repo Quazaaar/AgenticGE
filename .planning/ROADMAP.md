@@ -63,7 +63,7 @@ Plans:
 
 Plans:
 - [x] 03-01-PLAN.md — Inference serving layer (ModelServer, output filters, load_checkpoint refactor) with tests (BOT-03, BOT-04, BOT-06, BOT-07)
-- [ ] 03-02-PLAN.md — Discord bot wiring (handlers, slash command, cooldown, entry point) with tests and live verification (BOT-01, BOT-02, BOT-03, BOT-04, BOT-05, BOT-06, BOT-07)
+- [x] 03-02-PLAN.md — Discord bot wiring (handlers, slash command, cooldown, entry point) with tests and live verification (BOT-01, BOT-02, BOT-03, BOT-04, BOT-05, BOT-06, BOT-07)
 
 ### Phase 4: Deployment
 **Goal**: Bot running on cloud infrastructure, accessible to the friend group, with auto-restart and logging
