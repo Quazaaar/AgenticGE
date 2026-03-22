@@ -1,4 +1,4 @@
-.PHONY: prepare-data train-tokenizer train generate bot test test-verbose lint format stats help
+.PHONY: prepare-data train-tokenizer train generate bot test test-verbose lint format stats deploy deploy-download help
 
 prepare-data: ## Run full data pipeline: parse, clean, tokenize, encode, split
 	@mkdir -p data/processed
@@ -30,6 +30,12 @@ lint: ## Lint source and test files
 
 format: ## Format source and test files
 	uv run ruff format src/ tests/
+
+deploy: ## Deploy/update bot on VPS (run on server)
+	bash scripts/deploy.sh
+
+deploy-download: ## Force re-download model from R2 and deploy
+	bash scripts/deploy.sh --force-download
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-20s\033[0m %s\n", $$1, $$2}'
