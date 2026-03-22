@@ -73,10 +73,11 @@ Plans:
   1. Model runs inference on CPU with sub-5-second response time on the target VPS
   2. Bot deployed to a cloud VPS in the $5-10/month range and stays online reliably
   3. Process management (systemd or equivalent) ensures auto-restart on crash and persistent logging
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 04-01: TBD
+- [ ] 04-01-PLAN.md — Deployment artifacts: platform-specific PyTorch, systemd unit, deploy script, webhook alert (DEPL-01, DEPL-02, DEPL-03)
+- [ ] 04-02-PLAN.md — VPS provisioning, R2 upload, deploy, and end-to-end verification (DEPL-01, DEPL-02, DEPL-03)
 
 ## Progress
 
@@ -88,4 +89,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | 1. Data Pipeline and Tokenizer | 2/2 | Complete | - |
 | 2. Model Training | 2/2 | Complete | - |
 | 3. Discord Bot and Inference | 0/2 | Planning complete | - |
-| 4. Deployment | 0/0 | Not started | - |
+| 4. Deployment | 0/2 | Planning complete | - |
