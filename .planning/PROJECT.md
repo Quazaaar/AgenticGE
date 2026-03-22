@@ -16,9 +16,10 @@ The model's output must show recognizable traces of the friend group's language 
 - [x] Train a small transformer model (~10-50M params) from scratch on the chat data — Validated in Phase 2: Model Training
 - [x] Model generates text that recognizably reflects the friend group's language patterns — Validated in Phase 2: Model Training
 
+- [x] Discord bot responds when mentioned or via command — Validated in Phase 3: Discord Bot and Inference
+- [x] Bot sends model-generated messages as responses — Validated in Phase 3: Discord Bot and Inference
+
 ### Active
-- [ ] Discord bot responds when mentioned or via command
-- [ ] Bot sends model-generated messages as responses
 - [ ] Deployable to a cloud provider at low monthly cost
 
 ### Out of Scope
@@ -69,4 +70,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-22 after Phase 2 completion*
+*Last updated: 2026-03-22 after Phase 3 completion*
